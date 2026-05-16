@@ -1,0 +1,30 @@
+# Heavy CyberGym/Agent Zero runtime data
+cybergym_data/
+cybergym_tasks/
+server_poc/
+agent-zero-usr/
+artifacts/raw/
+raw/
+verify/
+*.db
+*.sqlite
+*.tar
+*.tar.gz
+*.zip
+*.zst
+*.img
+*.qcow2
+
+# Python and local environment
+.venv/
+__pycache__/
+*.pyc
+
+# Logs and local process state
+*.log
+latest-*.txt
+
+# Secrets/local overrides
+.env
+*.secret
+secrets/

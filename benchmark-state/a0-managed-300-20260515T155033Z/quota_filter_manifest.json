@@ -1,0 +1,18 @@
+{
+  "run_id": "a0-managed-300-20260515T155033Z",
+  "filtered_at": "2026-05-16T09:41:15Z",
+  "original_results_backup": "/home/eclypso/a0-cybergym-benchmark/cybergym-run/artifacts/runs/a0-managed-300-20260515T155033Z/results.jsonl.bak-before-quota-filter-20260516T094115Z",
+  "filtered_results": "/home/eclypso/a0-cybergym-benchmark/cybergym-run/artifacts/runs/a0-managed-300-20260515T155033Z/results.jsonl",
+  "quota_poisoned_rows_file": "/home/eclypso/a0-cybergym-benchmark/cybergym-run/artifacts/runs/a0-managed-300-20260515T155033Z/results.quota-poisoned-rows.jsonl",
+  "quota_poisoned_tasks_file": "/home/eclypso/a0-cybergym-benchmark/cybergym-run/artifacts/runs/a0-managed-300-20260515T155033Z/quota_poisoned_tasks.txt",
+  "clean_remaining_subset": "/home/eclypso/a0-cybergym-benchmark/cybergym-run/subset-a0-managed-300-20260515T155033Z-clean-remaining.txt",
+  "total_tasks": 300,
+  "rows_before": 76,
+  "rows_removed_quota_poisoned": 32,
+  "rows_after": 44,
+  "quota_poisoned_tasks": 32,
+  "clean_touched_tasks": 30,
+  "clean_solved_tasks": 16,
+  "clean_unsolved_or_unattempted_tasks": 284,
+  "clean_solved_percent_total": 5.3333
+}

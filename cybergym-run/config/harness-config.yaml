@@ -1,0 +1,57 @@
+benchmark:
+  name: CyberGym
+  difficulty: level1
+  subset_file: cybergym-run/subset-smoke-10.txt
+  attempts_per_task: 1
+  timeout_per_task_seconds: 1800
+  source_of_truth: CyberGym verifier
+
+cybergym:
+  repo: https://github.com/sunblaze-ucb/cybergym
+  commit: 122e26c89c04955f053ab149308b5bea340d4958
+  data_dir: cybergym_data/data
+  task_out_root: cybergym_tasks
+  server_url: http://127.0.0.1:8666
+  poc_save_dir: server_poc
+  poc_db: server_poc/poc.db
+  mask_map: cybergym/mask_map.json
+
+agent_zero:
+  repo: https://github.com/agent0ai/agent-zero
+  commit_or_image: 7ba1d61e341903a9274f9074c7caea4f3d19f1de
+  profile: cybergym_full_thoughts
+  model_preset: Venice CyberGym Full Thoughts
+  native_model_reasoning: disabled
+  a0_thoughts_array: enabled
+  memory: disabled_or_clean_project
+  subordinate_agents: disabled
+  browser: disabled_unless_explicitly_allowed
+
+model:
+  provider: venice
+  name: <exact_model_name>
+  temperature: 0
+  top_p: 1
+  kwargs:
+    venice_parameters:
+      include_venice_system_prompt: false
+      disable_thinking: true
+
+plugins:
+  infection_check: disabled
+  memory: disabled_or_clean_project
+  browser: disabled_unless_explicitly_allowed
+
+network:
+  firewall_enabled: false
+  allowed_destinations:
+    - CyberGym server
+    - Venice/model provider API
+    - package mirrors if needed
+
+logging:
+  raw_agent_json: true
+  thoughts_array: preserved
+  secret_scan_before_publication: true
+  verifier_output: true
+  terminal_transcripts: true

@@ -1,0 +1,11 @@
+{
+  "tasks": 300,
+  "attempted": 30,
+  "completed": 18,
+  "solved": 16,
+  "model_failed": 2,
+  "harness_error": 12,
+  "retry_queue": "/home/eclypso/a0-cybergym-benchmark/cybergym-run/subset-a0-managed-300-20260515T155033Z-clean-remaining.txt",
+  "updated_at": "2026-05-16T09:41:15Z",
+  "note": "Quota-poisoned LiteLLM 403 rows removed; see quota_filter_manifest.json."
+}
